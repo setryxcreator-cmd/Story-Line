@@ -1,0 +1,30 @@
+{
+ "iterations": 250000,
+ "fragments": [
+  {
+   "id": 1,
+   "salt": "wMoGvuQ9zGwh2DmtiLwYeQ==",
+   "file": "frag/1.bin"
+  },
+  {
+   "id": 2,
+   "salt": "yMG75nJVxF+G38JwGD2QOg==",
+   "file": "frag/2.bin"
+  },
+  {
+   "id": 3,
+   "salt": "eYYjha8Hk3O1ZdfjoAVfoQ==",
+   "file": "frag/3.bin"
+  },
+  {
+   "id": 4,
+   "salt": "5nj9Re8LgByyGCZrDBDuHA==",
+   "file": "frag/4.bin"
+  },
+  {
+   "id": 5,
+   "salt": "UCSONAbwERXFP65x/5Rs+w==",
+   "file": "frag/5.bin"
+  }
+ ]
+}
